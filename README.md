@@ -7,7 +7,7 @@
 | | ФИО | GitHub |
 |---|---|---|
 | Номер команды | | |
-| Студент 1 | | |
+| Студент 1 | Касен Ахат | ahatkasen4-sys |
 | Студент 2 | | |
 
 ## Условие
@@ -164,9 +164,9 @@ y = 9   ##########
 
 | Задача | Какие файлы изменили | Что добавили: класс, метод, свойство, строка |
 |---|---|---|
-| 1. Ловушка | | |
-| 2. Щит | | |
-| 3. Броня защищает | | |
+| 1. Ловушка | GameMap.cs, Levels.cs, Actions.cs | GameMap: TrapTile, IsTrap(); Levels.MapRows: символ ^; Actions: TrapDamage и проверка в Move |
+| 2. Щит | Item.cs, Catalog.cs, Levels.cs, Player.cs, Actions.cs, Renderer.cs | Item.Armor; Catalog.Shield(); товар 3; Player: Shield, Armor, Wear(); ветка в UseItem; броня в Status и BagText |
+| 3. Броня защищает | Combat.cs | Combat.MonsterAttacks: Damage(monster.Attack, player.Armor) |
 
 ## Как выполнить
 
